@@ -1,7 +1,9 @@
-
 from extract import log
 
 
+
+TEMP_AVG = (max + min) / 2
+IS_RAINY_DAY = 0
 
 
 logg = log("transform.log")
