@@ -1,0 +1,7 @@
+2026-12-01 08:27:05,101 INFO: The pipeline has began data ingestion
+2026-12-01 08:27:05,104 DEBUG: Starting new HTTPS connection (1): archive-api.open-meteo.com:443
+2026-12-01 08:27:05,764 DEBUG: https://archive-api.open-meteo.com:443 "GET /v1/archive?latitude=-1.28&longitude=36.5&start_date=2026-10-01&end_date=2026-10-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Crain_sum%2Cwind_speed_10m_max&timezone=Africa%2FNairobi HTTP/1.1" 200 None
+2026-12-01 08:27:05,766 INFO: The pipeline has began data ingestion
+2026-12-01 08:27:05,768 DEBUG: Starting new HTTPS connection (1): archive-api.open-meteo.com:443
+2026-12-01 08:27:06,386 DEBUG: https://archive-api.open-meteo.com:443 "GET /v1/archive?latitude=-1.28&longitude=36.5&start_date=2026-10-01&end_date=2026-10-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Crain_sum%2Cwind_speed_10m_max&timezone=Africa%2FNairobi HTTP/1.1" 200 None
+2026-12-01 08:27:06,388 INFO: Data Transformation of historical weather

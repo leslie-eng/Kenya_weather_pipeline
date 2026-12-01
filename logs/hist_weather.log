@@ -1,0 +1,8 @@
+2026-11-25 10:26:53,906 INFO: The pipeline has began data ingestion
+2026-11-25 10:26:53,910 DEBUG: Starting new HTTPS connection (1): geocoding-api.open-meteo.com:443
+2026-11-25 10:26:54,923 DEBUG: https://geocoding-api.open-meteo.com:443 "GET /v1/search?name=Nairobi&count=1&format=json HTTP/1.1" 200 208
+2026-11-25 10:26:54,927 INFO: Data Transformation of geological data
+2026-11-25 10:26:54,928 INFO: The pipeline has began data ingestion
+2026-11-25 10:26:54,930 DEBUG: Starting new HTTPS connection (1): archive-api.open-meteo.com:443
+2026-11-25 10:26:55,593 DEBUG: https://archive-api.open-meteo.com:443 "GET /v1/archive?latitude=-1.28&longitude=36.5&start_date=2026-10-01&end_date=2026-10-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Crain_sum%2Cwind_speed_10m_max&timezone=Africa%2FNairobi HTTP/1.1" 200 None
+2026-11-25 10:26:55,596 INFO: Data Transformation of historical weather
