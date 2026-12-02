@@ -1,0 +1,142 @@
+2026-12-02 14:36:38,968 | INFO | pipeline | ========== Pipeline run 1d2b3864-ba07-4c1f-9623-a81621f636c4 started ==========
+2026-12-02 14:36:38,970 | ERROR | pipeline | Pipeline run failed
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 32, in main
+    create_tables()
+    ~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 25, in create_tables
+    with closing(get_connection()) as conn:
+                 ~~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 17, in get_connection
+    raise RuntimeError(
+        "Missing database setting(s) in .env: " + ", ".join(missing)
+    )
+RuntimeError: Missing database setting(s) in .env: host
+2026-12-02 14:36:38,971 | ERROR | pipeline | Could not persist ETL run log
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 80, in main
+    write_run_log(
+    ~~~~~~~~~~~~~^
+        run_id, started_at, ended_at, extracted_total, loaded_total,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        rejected_total, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 123, in write_run_log
+    with closing(get_connection()) as conn:
+                 ~~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 17, in get_connection
+    raise RuntimeError(
+        "Missing database setting(s) in .env: " + ", ".join(missing)
+    )
+RuntimeError: Missing database setting(s) in .env: host
+2026-12-02 14:36:38,972 | INFO | pipeline | Run 1d2b3864-ba07-4c1f-9623-a81621f636c4 finished: status=failed extracted=0 loaded=0 rejected=0
+2026-12-02 14:43:45,919 | INFO | pipeline | ========== Pipeline run df0e0f46-db79-4ce7-8cac-3969ccad2f38 started ==========
+2026-12-02 14:43:45,921 | ERROR | pipeline | Pipeline run failed
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 32, in main
+    create_tables()
+    ~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 25, in create_tables
+    with closing(get_connection()) as conn:
+                 ~~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 17, in get_connection
+    raise RuntimeError(
+        "Missing database configurations in .env: " + ", ".join(missing)
+    )
+RuntimeError: Missing database configurations in .env: host
+2026-12-02 14:43:45,923 | ERROR | pipeline | Could not persist ETL run log
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 80, in main
+    write_run_log(
+    ~~~~~~~~~~~~~^
+        run_id, started_at, ended_at, extracted_total, loaded_total,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        rejected_total, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 123, in write_run_log
+    with closing(get_connection()) as conn:
+                 ~~~~~~~~~~~~~~^^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 17, in get_connection
+    raise RuntimeError(
+        "Missing database configurations in .env: " + ", ".join(missing)
+    )
+RuntimeError: Missing database configurations in .env: host
+2026-12-02 14:43:45,924 | INFO | pipeline | Run df0e0f46-db79-4ce7-8cac-3969ccad2f38 finished: status=failed extracted=0 loaded=0 rejected=0
+2026-12-02 14:49:08,979 | INFO | pipeline | ========== Pipeline run 738da1c5-95a7-488a-b9e8-13b10fbb1ce3 started ==========
+2026-12-02 14:49:12,582 | INFO | load | Database tables verified/created
+2026-12-02 14:49:19,312 | INFO | extract | Nairobi: extracted 696 daily rows (2025-01-01 to 2026-11-27)
+2026-12-02 14:49:25,710 | INFO | extract | Mombasa: extracted 696 daily rows (2025-01-01 to 2026-11-27)
+2026-12-02 14:49:29,731 | INFO | extract | Kisumu: extracted 696 daily rows (2025-01-01 to 2026-11-27)
+2026-12-02 14:49:32,931 | INFO | extract | Nakuru: extracted 696 daily rows (2025-01-01 to 2026-11-27)
+2026-12-02 14:49:35,689 | INFO | extract | Eldoret: extracted 696 daily rows (2025-01-01 to 2026-11-27)
+2026-12-02 14:49:35,727 | INFO | pipeline | Nairobi reconciliation passed: extracted=696 loaded=696 rejected=0
+2026-12-02 14:49:35,727 | INFO | pipeline | Mombasa reconciliation passed: extracted=696 loaded=696 rejected=0
+2026-12-02 14:49:35,727 | INFO | pipeline | Kisumu reconciliation passed: extracted=696 loaded=696 rejected=0
+2026-12-02 14:49:35,727 | INFO | pipeline | Nakuru reconciliation passed: extracted=696 loaded=696 rejected=0
+2026-12-02 14:49:35,727 | INFO | pipeline | Eldoret reconciliation passed: extracted=696 loaded=696 rejected=0
+2026-12-02 14:49:45,747 | INFO | load | Committed batch 738da1c5-95a7-488a-b9e8-13b10fbb1ce3
+2026-12-02 14:49:49,637 | ERROR | pipeline | Could not persist ETL run log
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 80, in main
+    write_run_log(
+    ~~~~~~~~~~~~~^
+        run_id, started_at, ended_at, extracted_total, loaded_total,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        rejected_total, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 126, in write_run_log
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        INSERT INTO etl_run_log
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        rejected, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ))
+    ^^
+psycopg2.ProgrammingError: can't adapt type 'UUID'
+2026-12-02 14:49:49,639 | INFO | pipeline | Run 738da1c5-95a7-488a-b9e8-13b10fbb1ce3 finished: status=success extracted=3480 loaded=3480 rejected=0
+2026-12-02 14:51:18,400 | INFO | pipeline | ========== Pipeline run 60efd8c4-ac0a-48c9-84cc-b278a991f467 started ==========
+2026-12-02 14:51:23,897 | INFO | load | Database tables verified/created
+2026-12-02 14:51:28,932 | INFO | extract | Nairobi: no new dates; weather request skipped
+2026-12-02 14:51:30,110 | INFO | extract | Mombasa: no new dates; weather request skipped
+2026-12-02 14:51:31,442 | INFO | extract | Kisumu: no new dates; weather request skipped
+2026-12-02 14:51:32,543 | INFO | extract | Nakuru: no new dates; weather request skipped
+2026-12-02 14:51:33,505 | INFO | extract | Eldoret: no new dates; weather request skipped
+2026-12-02 14:51:36,029 | ERROR | pipeline | Could not persist ETL run log
+Traceback (most recent call last):
+  File "/home/leslie/pipeline/kenya_weather_pipeline/pipeline.py", line 80, in main
+    write_run_log(
+    ~~~~~~~~~~~~~^
+        run_id, started_at, ended_at, extracted_total, loaded_total,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        rejected_total, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leslie/pipeline/kenya_weather_pipeline/load.py", line 127, in write_run_log
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        INSERT INTO etl_run_log
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        rejected, status, error_message,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ))
+    ^^
+psycopg2.ProgrammingError: can't adapt type 'UUID'
+2026-12-02 14:51:36,031 | INFO | pipeline | Run 60efd8c4-ac0a-48c9-84cc-b278a991f467 finished: status=success extracted=0 loaded=0 rejected=0
+2026-12-02 14:52:21,674 | INFO | pipeline | ========== Pipeline run 59186a76-310a-480f-acd8-4255d45dd539 started ==========
+2026-12-02 14:52:24,830 | INFO | load | Database tables verified/created
+2026-12-02 14:52:29,388 | INFO | extract | Nairobi: no new dates; weather request skipped
+2026-12-02 14:52:30,210 | INFO | extract | Mombasa: no new dates; weather request skipped
+2026-12-02 14:52:31,053 | INFO | extract | Kisumu: no new dates; weather request skipped
+2026-12-02 14:52:31,850 | INFO | extract | Nakuru: no new dates; weather request skipped
+2026-12-02 14:52:32,703 | INFO | extract | Eldoret: no new dates; weather request skipped
+2026-12-02 14:52:36,446 | INFO | pipeline | Run 59186a76-310a-480f-acd8-4255d45dd539 finished: status=success extracted=0 loaded=0 rejected=0
